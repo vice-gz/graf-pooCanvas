@@ -1,0 +1,22 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #333;
+  margin: 0;
+}
+
+canvas {
+  border: 2px solid #fff;
+  background-color: #000;
+}
+
+/* 🎨 Colores de las bolas */
+:root {
+  --ball1: #ff4c4c;   /* rojo */
+  --ball2: #4cff4c;   /* verde */
+  --ball3: #4c4cff;   /* azul */
+  --ball4: #ffff4c;   /* amarillo */
+  --ball5: #ff4cff;   /* rosa */
+}
